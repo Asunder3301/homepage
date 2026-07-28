@@ -1,0 +1,36 @@
+svg {
+    height: 25px;
+    width: 25px;
+}
+
+h1, p { margin: 0; }
+p { line-height: 1.6rem; }
+
+header {
+    background-color: rgb(0, 139, 139);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+}
+
+#about-img {
+    background-color: grey;
+    height: 400px;
+    width: 300px;
+}
+
+#about-me {
+    padding: 1.5rem;
+    padding-left: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-color: rgb(255, 255, 255);
+    min-height: 350px;
+    max-width: 450px;
+}
+
+.icons {
+    align-self: flex-end;
+}
