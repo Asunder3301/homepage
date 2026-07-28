@@ -1,36 +1,88 @@
 svg {
-    height: 25px;
-    width: 25px;
+  height: 25px;
+  width: 25px;
 }
 
-h1, p { margin: 0; }
-p { line-height: 1.6rem; }
+h1,
+h4,
+p {
+  margin: 0;
+}
+h2 {
+  margin-top: 0;
+}
+p {
+  line-height: 1.6rem;
+}
 
 header {
-    background-color: rgb(0, 139, 139);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 50vh;
+  background-color: rgb(0, 139, 139);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+}
+
+#about-img,
+.project-img {
+  background-color: rgb(128, 128, 128);
 }
 
 #about-img {
-    background-color: grey;
-    height: 400px;
-    width: 300px;
+  height: 400px;
+  width: 300px;
 }
 
 #about-me {
-    padding: 1.5rem;
-    padding-left: 1rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-evenly;
-    background-color: rgb(255, 255, 255);
-    min-height: 350px;
-    max-width: 450px;
+  padding: 1.5rem;
+  padding-left: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  background-color: rgb(255, 255, 255);
+  min-height: 350px;
+  max-width: 450px;
 }
 
 .icons {
-    align-self: flex-end;
+  justify-self: right;
+  align-self: flex-end;
+}
+
+main {
+  margin: 2rem 15rem;
+  min-height: 75vh;
+}
+
+#card-container {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+}
+
+.card {
+  min-height: 300px;
+}
+
+.project-img {
+  height: 250px;
+  min-width: 350px;
+  width: 100%;
+}
+
+.info {
+  display: grid;
+  grid-template-rows: 20% 80%;
+  grid-template-columns: 1fr 1fr;
+  padding: 0.5rem 2rem;
+}
+
+h4 {
+  align-self: self-end;
+  font-size: 1.3rem;
+}
+
+.info p {
+  margin: 0.5rem 0;
+  grid-column: 1 / -1;
 }
