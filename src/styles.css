@@ -109,13 +109,55 @@ footer .icons {
   align-self: flex-start;
 }
 
-h3 { font-size: 1.35rem; }
+h3 {
+  font-size: 1.35rem;
+}
 
-h3, footer p, address {
+h3,
+footer p,
+address {
   margin-bottom: 0.5rem;
 }
 
 #contact-img {
   height: 310px;
   width: 500px;
+}
+
+@media (600px <= width <= 800px) {
+  header {
+    padding: 1.5rem 0;
+  }
+
+  #about-img {
+    max-height: 400px;
+    max-width: 250px;
+  }
+
+  #about-me {
+    max-height: 150px;
+    max-width: 350px;
+  }
+
+  main {
+    margin: 2rem 1rem;
+  }
+
+  #card-container {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 350px));
+  }
+
+  footer {
+    padding: 1rem 0;
+    gap: 1rem;
+  }
+
+  .contact {
+    max-width: 15rem;
+  }
+
+  #contact-img {
+    max-height: 350px;
+    max-width: 250px;
+  }
 }
